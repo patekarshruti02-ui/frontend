@@ -1,0 +1,123 @@
+.services-page {
+    font-family: sans-serif;
+    color: #333;
+    background-color: #f9f9f9;
+    text-align: center;
+    padding-bottom: 60px;
+}
+
+.services-header {
+    background-color: #212f3d; 
+    color: white;
+    padding: 60px 20px;
+}
+
+.services-header h1 {
+    margin: 0 0 10px 0;
+    font-size: 36px;
+}
+
+.services-header p {
+    margin: 0;
+    color: #bbb;
+    font-size: 16px;
+}
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; 
+    gap: 25px;
+    max-width: 1100px;
+    margin: 50px auto 0 auto;
+    padding: 0 20px;
+}
+
+.service-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px 20px;
+    flex: 1;
+    min-width: 250px;
+    max-width: 280px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); 
+    transition: transform 0.3s ease;
+}
+
+.service-card h2 {
+    font-size: 20px;
+    color: #212f3d;
+    margin: 0 0 12px 0;
+}
+
+.service-card p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.trending-section {
+  padding: 60px 20px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.trending-title {
+  font-size: 28px;
+  color: #212f3d;
+  margin-bottom: 5px;
+}
+
+.trending-subtitle {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.recipes-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.recipe-img-card {
+  position: relative;
+  width: 280px;
+  height: 350px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.recipe-img-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+}
+
+.recipe-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8)); 
+  color: white;
+  padding: 20px;
+  text-align: left;
+}
+
+.recipe-info h3 {
+  margin: 0 0 5px 0;
+  font-size: 20px;
+}
+
+.recipe-info p {
+  margin: 0;
+  font-size: 14px;
+  color: #ccc;
+}

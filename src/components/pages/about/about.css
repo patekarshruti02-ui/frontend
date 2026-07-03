@@ -1,0 +1,139 @@
+.about-page {
+    font-family: sans-serif;
+    color: #333;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.about-img{
+    flex: 1;
+    display: flex;
+   justify-content: center;
+    align-items: center;
+}
+.about-img img{
+    height: auto;
+    max-width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.about-header {
+    background-color: #00965e;
+    color: white;
+    padding: 70px 50px;
+}
+
+.about-content {
+    max-width: 700px;
+    margin-left: 80px auto;
+    padding: 0 20px;
+}
+.about-container{
+
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    max-width: 1200px;
+    gap: 50px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.about-section {
+    margin-bottom: 35px;
+}
+
+.about-section h2 {
+    color: #00965e;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    font-size: 16px;
+    padding: auto;
+    background:white;
+}
+
+.why-list {
+    list-style: none;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    text-align: left;
+    max-width: 450px;
+    margin: 20px auto 0 auto;
+}
+
+.why-list li {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.why-list li::before {
+    content: "• ";
+    color: #00965e;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.why-section{
+    padding:70px 50px;
+    background:#00965e;
+    text-align:center;
+}
+
+.why-section h1{
+    font-size:42px;
+    font-weight:bold;
+    margin-bottom:50px;
+}
+
+.why-section span{
+    color:#f4a300;
+}
+
+.why-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.why-card{
+    width:280px;
+    background:#dbb1e8;
+    padding:30px 20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+
+.why-card.active{
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.icon{
+    width:70px;
+    height:70px;
+    background:#fff7e6;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:32px;
+    margin:0 auto 20px;
+}
+
+.why-card h3{
+    margin-bottom:15px;
+    font-size:26px;
+}
+
+.why-card p{
+    color:#666;
+    line-height:1.6;
+}
